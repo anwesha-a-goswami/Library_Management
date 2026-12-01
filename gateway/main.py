@@ -98,6 +98,7 @@ async def render_gateway_docs(selected_service: str) -> HTMLResponse:
         url: "/service-openapi/" + encodeURIComponent(serviceName) + ".json",
         dom_id: "#swagger-ui",
         deepLinking: true,
+        persistAuthorization: true,
         presets: [
           SwaggerUIBundle.presets.apis,
           SwaggerUIBundle.SwaggerUIStandalonePreset
