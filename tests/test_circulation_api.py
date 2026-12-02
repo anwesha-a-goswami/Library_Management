@@ -7,7 +7,7 @@ from sqlalchemy.orm import sessionmaker
 def test_circulation_issue_renew_ownership_and_return(
     circulation_client, access_token, monkeypatch,
 ):
-    from microservices.circulation import main as circulation
+    from microservices.circulation import services as circulation
     from microservices.circulation.database import engine
     from microservices.circulation.models import Loan
 
@@ -88,7 +88,7 @@ def test_circulation_issue_renew_ownership_and_return(
 def test_issue_rejects_borrow_limit_and_unpaid_fine_threshold(
     circulation_client, access_token, monkeypatch,
 ):
-    from microservices.circulation import main as circulation
+    from microservices.circulation import services as circulation
     from microservices.circulation.database import engine
     from microservices.circulation.models import Loan
 
