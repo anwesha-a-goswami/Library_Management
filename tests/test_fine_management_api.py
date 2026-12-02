@@ -7,7 +7,7 @@ from sqlalchemy.orm import sessionmaker
 def test_fine_payment_is_member_scoped_and_librarian_accessible(
     fine_client, access_token, monkeypatch,
 ):
-    from microservices.fine_management import main as fine_service
+    from microservices.fine_management import services as fine_service
     from microservices.fine_management.database import engine
     from microservices.fine_management.models import Fine
 
