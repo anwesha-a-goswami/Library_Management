@@ -1,7 +1,7 @@
 def test_reporting_paginates_live_circulation_data(
     reporting_client, access_token, monkeypatch,
 ):
-    from microservices.reporting import main as reports
+    from microservices.reporting import services as reports
 
     def fake_report_data(path, params):
         if path == "most-borrowed":
